@@ -39,6 +39,7 @@ Create an issue on repository and submit the issue.
 
 Now sync the local repositories to the remote repository.
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP1/Documentation/Cloning%20files%20to%20remote.jpeg)
+![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP1/Documentation/folder%20path.jpeg)
 
 Fork a repository by clicking on fork icon and that will be added to our account.
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP1/Documentation/Forking.jpeg)
