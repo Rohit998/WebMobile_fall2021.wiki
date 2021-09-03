@@ -45,7 +45,7 @@ HTML :https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/I
 
 CSS: https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP2/Source/Task2/style.css
 
-### TASK 3 Cube shaped color grid
+### TASK 3 : Cube shaped color grid
 
 * In this task we need to use both Html div and span, CSS elements to form a grid having 70X70 size and centre aligned .
 
