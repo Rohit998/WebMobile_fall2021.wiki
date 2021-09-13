@@ -20,4 +20,17 @@ Step 4: Using if else loop compare user choice with computers, and declare the r
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/6.jpeg)
 ### Output:
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/1.jpeg)
+
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/9.jpeg)
+
+### Task 2: RWD Task
+### Step 1: Link bootstrap to your project
+![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/bootstrap%20code1.png)
+### Step 2: Using bootstrap classes, we can make our webpage responsive
+![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/5.jpeg)
+### Output:
+![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/2.jpeg)
+
+![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/3.jpeg)
+
+![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/4.jpeg)
