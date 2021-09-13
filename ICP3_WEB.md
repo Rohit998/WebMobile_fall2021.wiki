@@ -16,7 +16,7 @@
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/game_jquery.png)
 ### Step 3: For computer choice create random numbers and assign Rock, paper or scissors like below logic
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/game_oppChoice.png)
-Step 4: Using if else loop compare user choice with computers, and declare the result using alert method.
+### Step 4: Using if else loop compare user choice with computers, and declare the result using alert method.
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/6.jpeg)
 ### Output:
 ![](https://github.com/Rohit998/WebMobile_fall2021/blob/main/2021_Fall%20Web/ICP3/Documentation/1.jpeg)
